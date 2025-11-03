@@ -14,8 +14,8 @@ export class CreateAccountCommand {
 export class WithdrawAccountCommand {
     constructor(
         public readonly cardNumber: string,
-        public readonly nip: string,
-        public readonly balance: number
+        public readonly pin: string,
+        public readonly amount: number
     ) {}
 
 }
